@@ -1,0 +1,131 @@
+/* Estilo das divisões padrão (Quadro 1) [cite: 179] */
+header { 
+    display: block; 
+    margin-bottom: 1px; 
+}
+
+nav { 
+    display: block; 
+    width: 20%; 
+    float: left; 
+}
+
+section { 
+    display: block; 
+    width: 70%; 
+    float: right; 
+}
+
+/* Classes de Estilo da Página (Quadro 2) [cite: 180] */
+body {
+    background-color: #60A040;
+    color: #F0E090;
+    font-size: 16px;
+    font-family: 'Stoke', 'Lucida Bright', 'liberation', serif;
+}
+
+a:link { color: #F0E0A0; text-decoration: none; }
+a:visited { color: #F0E080; text-decoration: none; }
+
+ol, ul { line-height: 200%; }
+
+.ender {
+    float: right;
+    text-align: right;
+    line-height: 140%;
+    font-size: 14px;
+    font-family: 'Karla', 'Verdana', 'Ubuntu', sans-serif;
+}
+
+.imgLogo {
+    border-bottom: 4px solid #F0E090;
+    margin-bottom: 6px;
+    padding-bottom: 15px;
+}
+
+.apres {
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Estilos dentro de <nav> [cite: 178] */
+nav ul {
+    color: #F0E090;
+    line-height: 230%;
+    margin-top: 40px;
+    list-style-type: disc;
+}
+
+/* --- Estilos para Cuidados.html (Questão 3) --- */
+.titulo { text-align: center; }
+.listaCuida {
+    width: 380px;
+    color: #3366BB;
+    background-color: #FFFFBB;
+    padding: 10px;
+    border: 2px solid #000000;
+    margin: 10px auto; /* Centraliza a lista */
+}
+.listaCuida ul { list-style-type: square; } /* Itens com quadrado */
+.listaCuida ol { 
+    list-style-type: lower-alpha; /* Letras minúsculas */
+    color: #C00000; /* Cor vermelha para os preços/itens da ol */
+}
+
+/* --- Estilos para Produtos.html (Questão 4) --- */
+.tabProd {
+    border-collapse: collapse;
+    margin-top: 6px;
+    font-size: 15px;
+    background-color: #FFFFFF;
+    color: #114499;
+    font-family: 'Karla', 'Verdana', 'Ubuntu', sans-serif;
+}
+.tabProd th, .tabProd td {
+    border: 2px solid #000000;
+    padding: 6px 12px;
+}
+.linTH {
+    color: #FFFFFF;
+    background-color: #0077BB;
+    vertical-align: middle;
+    text-align: center;
+}
+.colTH {
+    color: #FFFFFF;
+    background-color: #22AAEE;
+    text-align: left;
+}
+.imgPet { width: 40px; height: 40px; }
+.imgProd { width: 90px; height: 90px; }
+
+/* --- Estilos para Pedidos.html (Questão 5) --- */
+.divCompras {
+    width: 540px;
+    color: #2255AA;
+    background-color: #FFFFBB;
+    padding: 6px 6px 15px 6px;
+    font-size: 12px;
+    margin: 20px auto;
+    border: 2px solid #000000;
+}
+.listaCompras {
+    width: 210px;
+    height: 160px;
+    float: right;
+    margin: 2px 0 0 10px;
+}
+.colLabSelProd { width: 230px; height: 40px; float: left; }
+.colSelProd { width: 160px; float: right; }
+.divLinha { width: 500px; margin-bottom: 6px; clear: both; }
+.colPri { width: 90px; float: left; display: block; }
+.impGrande { width: 380px; }
+.impMedio { width: 80px; }
+.impTelef { width: 90px; }
+.impEnder { width: 180px; height: 50px; }
+.numDD { width: 30px; }
+.numQD { width: 50px; }
+.fsEsq { float: left; display: inline; margin: 0; }
+.fsDir { float: right; display: inline; margin: 0; }
+.botoes { text-align: right; margin: 20px 10px 0 10px; }
+

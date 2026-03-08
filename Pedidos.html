@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrapet - Pedidos</title>
+    <link href="https://fonts.googleapis.com/css?family=Karla|Stoke" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="Carrapet.css">
+    <base target="_blank">
+</head>
+<body>
+    <header>...</header>
+    <nav>...</nav>
+    <section>
+        <div class="divCompras">
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Identificação</legend>
+                    <div class="divLinha">
+                        <label class="colPri">Nome:</label>
+                        <input type="text" name="txtNome" class="impGrande">
+                    </div>
+                    <div class="divLinha">
+                        <label class="colPri">E-mail:</label>
+                        <input type="email" name="txtEmail" class="impGrande">
+                    </div>
+                    <div class="divLinha">
+                        <label class="colPri">Endereço:</label>
+                        <textarea name="txtEnd" class="impEnder"></textarea>
+                        <label>Telefone: <input type="tel" name="txtTel" class="impTelef"></label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Seleção de Produtos e Pagamento</legend>
+                    <textarea class="listaCompras" name="listaPed" readonly></textarea>
+                    
+                    <div class="colLabSelProd">
+                        <label>Produtos:<br>
+                            <select name="selProd" size="5" class="colSelProd">
+                                <optgroup label="Rações">
+                                    <option>Ração Aipo 90</option>
+                                    <option>Ração Gran Plus 90</option>
+                                    <option>Ração Pedigree 90</option>
+                                </optgroup>
+                                <optgroup label="Brinquedo"></optgroup>
+                                    <option>Brinquedo Jambo 90</option>
+                                <optgroup>
+                                <optgroup label="Higiene">
+                                    <option>Banho Pequeno</option>
+                                    <option>Banho Medio</option>
+                                    <option>Banho Grande</option>
+                                </optgroup>
+                                <optgroup label="Tosa">
+                                    <option>Tosa Peuquena</option>
+                                    <option>Tosa Média</option>
+                                    <option>Tosa Grande</option>
+                                </optgroup>
+                            </select>
+                        </label>
+                    </div>
+
+                    <fieldset class="fsEsq">
+                        <legend>Cartão</legend>
+                        <label><input type="radio" name="card" checked> Visa</label>
+                        <label><input type="radio" name="card"> Master</label>
+                        <label>Número: <input type="text" name="txtNumCard" class="impMedio"></label>
+                    </fieldset>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+    </section>
+</body>
+</html>
